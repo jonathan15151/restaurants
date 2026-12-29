@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Pradas · maquette</title><meta name="theme-color" content="#1f3329"><style>
+@font-face{font-family:Titre;src:url(../taste/fonts/bricolage.woff2) format("woff2");font-weight:200 900;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:Texte;src:url(../taste/fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{--fond:#1f3329;--voile:10 20 15;--sur:#fbf8ef;--papier:#fbfaf7;--encre:#18211c;--bouton:#f3d9a4;--btxt:#18211c;--lien:#1f5a3e;--bord:clamp(1.25rem,4.5vw,5.5rem);--air:clamp(4.5rem,10vw,10rem)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papier);color:var(--encre);font:400 1.125rem/1.5 Texte,system-ui,sans-serif}
+img{display:block;width:100%;height:auto}p,h1,h2,h3,figure,dl,dd{margin:0}a{color:inherit}
+h1,h2,.tel{font-family:Titre,system-ui,sans-serif;font-weight:650;font-stretch:88%;line-height:.93;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(2.4rem,5.6vw,5.4rem)}
+:focus-visible{outline:3px solid var(--lien);outline-offset:4px}.ouverture :focus-visible{outline-color:var(--sur)}
+.demo{background:#111;color:#f3f3f3;font-size:.875rem;line-height:1.4;padding:.6rem var(--bord)}
+.menu{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.3rem 2rem;position:relative;z-index:2}
+.menu div{display:flex;gap:clamp(1.1rem,2.4vw,2.2rem)}.menu a{text-decoration:none;font-weight:550;padding:.6rem 0}.menu a:hover{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
+.btn{display:inline-block;background:var(--bouton);color:var(--btxt);text-decoration:none;font-weight:650;font-size:1.125rem;line-height:1.25;padding:1.05rem 1.5rem;border-radius:.4rem;transition:transform .18s ease}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.98)}
+.ouverture{background:var(--fond);color:var(--sur);position:relative;overflow:hidden;padding:1.1rem var(--bord) clamp(2rem,4.5vw,4.5rem);min-height:min(calc(100svh - 2.5rem),62rem);display:flex;flex-direction:column}
+.mots{margin-top:auto;position:relative;z-index:1}
+.mots h1{font-size:clamp(2.2rem,var(--h),11rem);max-width:52vw;overflow-wrap:break-word}
+.mots p{font-size:clamp(1.15rem,1.7vw,1.6rem);line-height:1.35;margin:1.4rem 0 1.8rem;max-width:27em}
+.disque .sujet{position:absolute;width:min(62vw,104svh);right:max(-9vw,-9rem);top:50%;transform:translateY(-50%);filter:drop-shadow(0 2.2rem 2.4rem rgb(0 0 0/.32))}
+.disque .mots h1{max-width:41vw}.disque .menu{justify-content:flex-start;gap:.3rem clamp(1.6rem,3vw,3rem)}
+.disque .mots p{max-width:17em}
+.moitie .sujet{position:absolute;right:0;top:0;width:50%;height:100%;object-fit:cover;object-position:50% 70%}.moitie .menu{justify-content:flex-start;gap:.3rem clamp(1.6rem,3vw,3rem);max-width:44vw}.moitie .mots h1{max-width:43vw}.moitie .mots p{max-width:17em}
+.pleine .sujet{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.pleine::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgb(var(--voile)/.82),rgb(var(--voile)/.45) 45%,rgb(var(--voile)/.05) 75%),linear-gradient(0deg,rgb(var(--voile)/.55),transparent 45%,rgb(var(--voile)/.5))}
+.carte{padding:var(--air) var(--bord) 0}
+.tete{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem 3rem;margin-bottom:clamp(2rem,4vw,4rem)}
+.tete p{max-width:25em}
+.plats{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(2.4rem,4.5vw,5rem) clamp(1.1rem,2.2vw,2.4rem)}
+.plat img{object-fit:cover;border-radius:.4rem;margin-bottom:.9rem}
+.plat:nth-child(1){grid-column:span 7}.plat:nth-child(2){grid-column:span 5;align-self:end}.plat:nth-child(1) img{aspect-ratio:7/6}.plat:nth-child(2) img{aspect-ratio:4/5}
+.plat:nth-child(n+3){grid-column:span 4}.plat:nth-child(n+3) img{aspect-ratio:1}
+.plat h3{font-size:1.35rem;line-height:1.2;font-weight:680;display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 1rem}
+.plat h3 span{font-weight:450;font-size:1.05rem;white-space:nowrap;opacity:.72}.plat p{margin-top:.35rem;max-width:32em}
+.cuisine{margin-top:var(--air);position:relative}
+.cuisine img{height:min(92svh,64vw);object-fit:cover}
+.cuisine div{padding:1.6rem var(--bord) 0;display:grid;grid-template-columns:5fr 7fr;gap:1rem 3rem;align-items:start}.cuisine p{max-width:29em;font-size:1.25rem;line-height:1.45}
+.fin{padding:var(--air) var(--bord) 0;display:grid;grid-template-columns:5fr 6fr;gap:clamp(2rem,6vw,7rem);align-items:center}
+.fin img{aspect-ratio:4/5;object-fit:cover;border-radius:.4rem}.fin p{margin-top:1.4rem;max-width:25em;font-size:1.25rem;line-height:1.45}
+.salle{padding:var(--air) var(--bord) 0;display:grid;grid-template-columns:4fr 8fr;gap:clamp(1.5rem,4vw,5rem);align-items:end}
+.salle img{aspect-ratio:3/2;object-fit:cover;border-radius:.4rem}.salle img{object-position:50% 75%}.salle p{margin-top:1.2rem;max-width:23em}
+.heures{padding:var(--air) var(--bord);display:grid;grid-template-columns:5fr 7fr;gap:2rem 4rem}
+.etat{margin-top:1.2rem;font-size:1.25rem;font-weight:600}
+.heures dl{font-size:clamp(1.15rem,1.7vw,1.5rem);font-variant-numeric:tabular-nums}
+.heures dl div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 1.5rem;padding:.62rem .9rem;border-radius:.4rem}
+.heures dd{text-align:right;margin-left:auto}.heures dd span{white-space:nowrap}.heures .auj{background:var(--fond);color:var(--sur);font-weight:650}.heures .non dd{opacity:.65}
+.reserver{background:var(--fond);color:var(--sur);padding:clamp(3.5rem,8vw,8rem) var(--bord)}
+.reserver p{font-size:1.25rem;max-width:28em;margin-top:1.2rem}
+.tel{display:inline-block;font-size:clamp(1.8rem,11.4vw,12rem);text-decoration:none;white-space:nowrap;margin-top:2.2rem;font-variant-numeric:tabular-nums}.tel:hover{text-decoration:underline;text-decoration-thickness:.05em;text-underline-offset:.12em}
+.reserver :focus-visible{outline-color:var(--sur)}
+.venir{padding:var(--air) var(--bord);display:grid;grid-template-columns:7fr 5fr;gap:2rem 4rem;align-items:end}
+.venir address{font-style:normal;font-size:clamp(1.3rem,2.2vw,2rem);line-height:1.3;margin-top:1.4rem}
+.venir .btn{justify-self:start}.clair{background:var(--encre);color:var(--papier)}
+.note{font-weight:650}footer{padding:1.6rem var(--bord) 2.4rem;font-size:.95rem;line-height:1.5;background:color-mix(in srgb,var(--encre) 7%,var(--papier))}footer p+p{margin-top:.5rem}footer p{max-width:70em}
+@media(max-width:760px){
+.ouverture{min-height:0;padding-bottom:2rem}.menu .n{flex-basis:100%}
+.mots h1,.disque .mots h1{font-size:clamp(1.7rem,var(--hm),7rem);max-width:none}.mots p{margin:.9rem 0 1.2rem}.demo{font-size:.8125rem}.menu{gap:0 2rem}.menu a{padding:.4rem 0}
+.disque .sujet{position:relative;right:auto;top:auto;transform:none;width:84vw;margin:.6rem 0 1.4rem 18vw}
+.disque .mots{margin-top:0}.disque .mots p{max-width:none}
+.moitie .menu{max-width:none}.moitie .sujet{position:relative;width:100vw;height:82vw;margin:.8rem calc(-1*var(--bord)) 1.4rem}.moitie .mots{margin-top:0}.moitie .mots h1,.moitie .mots p{max-width:none}
+.pleine{min-height:calc(94svh - 4rem)}.pleine .sujet{object-position:58% 0}.pleine::after{background:linear-gradient(0deg,rgb(var(--voile)/.92),rgb(var(--voile)/.62) 45%,transparent 72%,rgb(var(--voile)/.6))}
+.plats{grid-template-columns:1fr 1fr}.plat:nth-child(n){grid-column:span 2}.plat:nth-child(1) img,.plat:nth-child(2) img{aspect-ratio:1}
+.plat:nth-child(n+3) img{aspect-ratio:4/3}
+.cuisine img{height:115vw}.cuisine div,.fin,.salle,.heures,.venir{grid-template-columns:1fr}
+.salle img{order:-1}.salle{padding-inline:0}.salle>div{padding-inline:var(--bord)}.salle img{border-radius:0}
+.fin img{width:82%}.heures dl div{margin-inline:-.9rem}
+.btn{display:block;text-align:center}.venir .btn{justify-self:stretch}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style></head><body>
+<p class="demo">Maquette de démonstration préparée par Jonatha Divialle Cecile (ECE Lyon) pour Le Pradas. Ce n’est pas le site officiel. Les plats et les photos sont des exemples, à remplacer par les vôtres.</p>
+<header class="ouverture moitie"><nav class="menu" aria-label="Menu"><a class="n" href="#carte">Cuisine française à Allos</a><div><a href="#carte">La carte</a><a href="#horaires">Horaires</a><a href="#venir">Venir</a></div></nav>
+<img class="sujet" src="../taste/photos/bistrot-hero.webp" alt="Une assiette de bœuf grillé, un bol de frites et un verre de vin rouge" fetchpriority="high"><div class="mots" style="--h:8.6vw;--hm:15vw"><h1>Le Pradas</h1><p>Ouvert tous les jours sauf le dimanche. Réservez votre table en un appel.</p><a class="btn" href="tel:+33492830628">Appeler pour réserver</a></div></header>
+<main>
+<section class="carte" id="carte"><div class="tete"><h2>La carte</h2><p>Chaque plat a sa photo, sa description et son prix. Ici, ce sont des exemples.</p></div><div class="plats"><article class="plat"><img src="../taste/photos/bistrot-1.webp" alt="Bavette et frites" loading="lazy"><h3>Bavette et frites<span>Votre prix</span></h3><p>Bœuf grillé, frites, persil</p></article><article class="plat"><img src="../taste/photos/bistrot-2.webp" alt="Bœuf grillé" loading="lazy"><h3>Bœuf grillé<span>Votre prix</span></h3><p>Pièce de bœuf tranchée, frites, sauce</p></article><article class="plat"><img src="../taste/photos/bistrot-3.webp" alt="Bœuf mijoté" loading="lazy"><h3>Bœuf mijoté<span>Votre prix</span></h3><p>Bœuf, carottes, oignons, herbes</p></article><article class="plat"><img src="../taste/photos/bistrot-4.webp" alt="L’assiette du chef" loading="lazy"><h3>L’assiette du chef<span>Votre prix</span></h3><p>Selon le marché du jour</p></article><article class="plat"><img src="../taste/photos/bistrot-5.webp" alt="Crème brûlée" loading="lazy"><h3>Crème brûlée<span>Votre prix</span></h3><p>Vanille, framboise, menthe</p></article></div></section>
+<section class="cuisine"><img src="../taste/photos/bistrot-cuisine.webp" alt="Un cuisinier dresse des assiettes à la pince" loading="lazy"><div><h2>En cuisine</h2><p><span class="note">Note pour le restaurant : </span>Un geste, une assiette qui se termine. On comprend tout de suite que c’est cuisiné.</p></div></section>
+<section class="fin"><img src="../taste/photos/bistrot-fin.webp" alt="Des crèmes brûlées dorées dans leurs ramequins" loading="lazy"><div><h2>Garder une place pour le dessert</h2><p><span class="note">Note pour le restaurant : </span>Un dessert bien photographié se commande avant même la fin du plat.</p></div></section>
+<section class="salle"><div><h2>Prendre place</h2><p><span class="note">Note pour le restaurant : </span>La lumière, les verres, la table dressée. Vos clients voient où ils vont s’asseoir.</p></div><img src="../taste/photos/bistrot-salle.webp" alt="Une table dressée dans une salle aux boiseries sombres" loading="lazy"></section>
+<section class="heures" id="horaires"><div><h2>Horaires</h2><p class="etat" aria-live="polite"></p></div><dl><div><dt>Lundi</dt><dd><span>7 h à 23 h</span></dd></div><div><dt>Mardi</dt><dd><span>7 h à 23 h</span></dd></div><div><dt>Mercredi</dt><dd><span>7 h à 23 h</span></dd></div><div><dt>Jeudi</dt><dd><span>7 h à 23 h</span></dd></div><div><dt>Vendredi</dt><dd><span>7 h à 23 h</span></dd></div><div><dt>Samedi</dt><dd><span>7 h à 23 h</span></dd></div><div class=non><dt>Dimanche</dt><dd>Fermé</dd></div></dl></section>
+<section class="reserver"><h2>Réserver une table</h2><p>Un appel suffit. Dites-nous le jour, l’heure et le nombre de personnes.</p><a class="tel" href="tel:+33492830628">04 92 83 06 28</a></section>
+<section class="venir" id="venir"><div><h2>Venir chez nous</h2><address>Le Pradas<br>Le Village<br>04260 Allos</address></div><a class="btn clair" href="https://www.google.com/maps/search/?api=1&amp;query=Le%20Pradas%20Le%20Village%2C%2004260%20Allos" target="_blank" rel="noopener">Ouvrir l’itinéraire</a></section>
+</main>
+<footer><p>Maquette non officielle. Nom, adresse, téléphone et horaires repris de sources publiques (OpenStreetMap), à valider par le restaurant.</p><p>Photos d’illustration : Unsplash.</p></footer><script>
+(()=>{const H=[[["07:00", "23:00"]], [["07:00", "23:00"]], [["07:00", "23:00"]], [["07:00", "23:00"]], [["07:00", "23:00"]], [["07:00", "23:00"]], []],J=["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"];const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const d=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(p.weekday),t=p.hour+':'+p.minute,f=h=>h=='24:00'?'minuit':h.replace(':00',' h').replace(':',' h ').replace(/^0/,'');
+document.querySelectorAll('.heures dl div')[d].classList.add('auj');let m='';
+const o=H[d].find(c=>t>=c[0]&&t<c[1]),s=H[d].find(c=>t<c[0]);
+if(o)m="Ouvert en ce moment, jusqu'à "+f(o[1])+'.';else if(s)m="Fermé pour l'instant. Ouvre aujourd'hui à "+f(s[0])+'.';
+else for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k].length){m='Fermé. Ouvre '+(i==1?'demain':J[k].toLowerCase())+' à '+f(H[k][0][0])+'.';break}}
+document.querySelector('.etat').textContent=m})()
+</script></body></html>
